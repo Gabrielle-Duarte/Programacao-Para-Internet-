@@ -3,76 +3,57 @@ body {
     justify-content: center;
     align-items: center;
     height: 100vh;
-    background-color: #f5f5f5;
+    background-color: #333;
     margin: 0;
     font-family: Arial, sans-serif;
+    color: #ccc;
 }
 
-.calculator {
-    background-color: white;
-    padding: 20px;
-    border-radius: 10px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-    width: 260px;
+.container {
+    text-align: center;
 }
 
-#display {
-    width: 100%;
-    padding: 10px;
-    font-size: 1.5em;
-    text-align: right;
+#timer {
+    font-size: 3em;
     margin-bottom: 20px;
-    border: none;
-    background-color: #eee;
-    color: #333;
-    box-sizing: border-box;
-    border-radius: 5px;
 }
 
-.buttons {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    grid-gap: 10px;
+.controls {
+    margin-bottom: 20px;
 }
 
 button {
-    padding: 15px;
-    font-size: 1.2em;
+    padding: 10px 20px;
+    margin: 0 10px;
     border: none;
     border-radius: 5px;
     cursor: pointer;
-    transition: background-color 0.2s;
+    font-size: 1em;
 }
 
-button.number {
-    background-color: #ccc;
-    color: white;
-}
-
-button.operator {
-    background-color: #555;
-    color: white;
-}
-
-button.clear {
-    background-color: #ff5555;
-    color: white;
-}
-
-button.equal {
-    grid-row: span 4;
+#startPauseBtn {
     background-color: #007BFF;
     color: white;
 }
 
-button:hover {
-    background-color: #ddd;
+#stopBtn {
+    background-color: #ccc;
+    color: #555;
 }
 
-.calculator > .buttons > button:nth-child(n):not(.equal) {
-    margin-bottom: 5px;
+#stops {
+    background-color: #ccc;
+    padding: 10px;
+    border-radius: 5px;
 }
 
-.calculator > .buttons > button:nth-child(1) {
-    margin-left: 5px;
+#stops h3 {
+    color: black;
+}
+
+#stopList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    color: #000; 
 }
