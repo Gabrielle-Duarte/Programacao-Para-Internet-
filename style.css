@@ -1,0 +1,21 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: darkgray;
+}
+
+div{
+    width: 50%;
+    padding: 5px;
+    border: solid;
+    box-shadow: black 0px 0px 50px;
+    background-color: snow;
+}
