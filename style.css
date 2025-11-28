@@ -1,75 +1,66 @@
-body {
-    background-color: #1a1a2e;
-    color: #fff;
-    font-family: Arial, sans-serif;
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-    padding-top: 50px;
+*{
     margin: 0;
+    padding: 0;
+    text-align: center;
+    color: white; 
+}
+
+body, html{
     height: 100vh;
+    width: 100vw;
 }
 
-.container {
-    width: 80%;
-    max-width: 800px;
-    text-align: center;
+#lateral{
+    background-color: orange;
+    height: 100%;
+    width: 20%;
 }
 
-.search-bar {
-    margin-bottom: 20px;
-}
-
-#iBusca {
-    padding: 10px;
-    width: 70%;
-    font-size: 1em;
-    border: none;
-    border-radius: 5px;
-}
-
-#btnBusca {
-    padding: 10px 20px;
-    font-size: 1em;
-    border: none;
-    border-radius: 5px;
-    background-color: #007BFF;
-    color: white;
-    cursor: pointer;
-}
-
-#movieList {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    justify-content: center;
-}
-
-.movie {
-    background-color: #273c75;
-    border-radius: 10px;
-    padding: 15px;
-    width: 250px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    text-align: center;
-    margin-bottom: 20px;
-}
-
-.movie img {
+#cima{
+    background-color: black;
     width: 100%;
-    height: auto;
-    border-radius: 10px;
-    margin-top: 10px;
+    height: 20%;
+    display: flex;
+    flex-direction: row;
 }
 
-.movie-title {
-    font-size: 1.2em;
-    font-weight: bold;
-    margin-bottom: 10px;
+#cima>*{
+    align-self: self-end;
+    height: 50px;
+    width: 50px;
+    background-color: darkcyan;
+    border-radius: 100px;
+    margin: 20px;
 }
 
-.movie-year, .movie-synopsis {
-    font-size: 0.9em;
-    color: #ccc;
-    margin-bottom: 10px;
+#corpo{
+    display: flex;
+    height: 100%;
+    width: 100%;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+}
+
+#centro{
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+}
+
+#centro>*:not(#conteudo){
+    background-color: rgb(74, 143, 255);
+    width: 100%;
+    height: 20%;
+}
+
+#conteudo{
+    background-color: rgb(93, 59, 148);
+    height: 100%;
+}
+
+#lateral,#cabecalho,#conteudo,#rodape {
+    padding-top: 20px;   
 }
