@@ -1,27 +1,15 @@
 <!DOCTYPE html>
-<head>   
-   <title>Exemplo especificidade de seletores</title>
-   <style>
-      /*regra 1 - Aplica a cor vermelha a todos os elementos <li>*/ li{color:red;}
-      /*regra 2 - Altera a cor de qualquer elemento com a classe _churras_ para verde, tem prioridade sobre a regra 1 por ser uma classe mais especifica para o seletor*/ .churras{color:green;}
-      /*regra 3 - Define a cor cinza para todos os elementos com a classe _fruta_*/ .fruta{color:gray}
-      /*regra 4 - Aplica cor preta a qualquer <li> com classe _churras_ que venha imediatamente apos outro <li>*/ li+li.churras{color: black;}
-      /*regra 5 - Define magenta para elementos com a classe churras que tambem possuem o atributo draggable="true"*/ .churras[draggable="true"]{color: magenta;}
-      /*regra 6 - Define azul para os elementos com esses IDs*/ #lip1,#lip2,#lip3{color:blue}
-      /*regra 7 - Define laranja especificamente para o elemento com id lip3 e classe fruta*/ #lip3.fruta{color:orange}
-      /*regra 8 - Define roxo para um <li> que seja filho direto de um <ol>, tenha classe churras e id lip5*/ ol>li.churras#lip5{color:purple}
-   </style>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vertical</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>   
-   <ol>
-   <!--item 1--> <li id="lip0">Abacaxi</li>  
-   <!--item 2--> <li           class="fruta">Melão</li>
-   <!--item 3--> <li id="lip2" class="fruta">Pera</li>
-   <!--item 4--> <li id="lip3" class="fruta">Uva</li>
-   <!--item 5--> <li id="lip4" class="fruta">Maçã</li>
-   <!--item 6--> <li           class="churras">Carne</li>
-   <!--item 7--> <li           class="churras">Linguiça</li>
-   <!--item 8--> <li id="lip7" class="churras" draggable="true">Pão de alho</li>
-   </ol>   
+<body>
+    <div style="background-color: blueviolet;">1</div>
+    <div style="background-color: green;">2</div>
+    <div style="background-color: red;">3</div>
+    <div style="background-color: yellow;">4</div>
 </body>
 </html>
