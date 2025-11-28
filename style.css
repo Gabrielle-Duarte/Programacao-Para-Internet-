@@ -1,66 +1,84 @@
 *{
-    margin: 0;
     padding: 0;
-    text-align: center;
-    color: white; 
+    margin: 0;
 }
 
-body, html{
+div{
+    width: 100%;
+    height: 70px;
+}
+
+body{
     height: 100vh;
     width: 100vw;
-}
-
-#lateral{
-    background-color: orange;
-    height: 100%;
-    width: 20%;
-}
-
-#cima{
-    background-color: black;
-    width: 100%;
-    height: 20%;
     display: flex;
-    flex-direction: row;
+    align-items: center;
+    justify-content: center;
 }
 
-#cima>*{
-    align-self: self-end;
+#chat{
+    height: 450px;
+    width: 300px;
+    border: solid gray;
+    border-radius: 10px;
+    display: flex;
+    padding: 10px;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.conversa{
+    width: 100%;
+    height: 100%;
+    border: solid gray;
+    margin-top: 5px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.nome{
+    position: relative;
+    bottom: -5px;
+    color: gray;
+    font-size: 10px;
+    text-indent: 10px;
+}
+
+.horario{
+    position: relative;
+    top: -30px;
+    color: gray;
+    font-size: 10px;
+    text-indent: 10px;
+}
+
+.foto{
+    border: solid;
     height: 50px;
     width: 50px;
-    background-color: darkcyan;
-    border-radius: 100px;
-    margin: 20px;
+    border-radius: 100%;
+    margin-left: 10px;
+    margin-right: 10px;
 }
 
-#corpo{
+#campoEnviar{
     display: flex;
-    height: 100%;
-    width: 100%;
-}
-
-.container{
-    display: flex;
+    align-items: center;
+    justify-content: center;
     flex-direction: column;
 }
 
-#centro{
-    display: flex;
-    width: 100%;
-    flex-direction: column;
+#enviar{
+    align-self: end;
+    position: relative;
+    right: 30px;
+    margin: 5px;
 }
 
-#centro>*:not(#conteudo){
-    background-color: rgb(74, 143, 255);
-    width: 100%;
-    height: 20%;
-}
-
-#conteudo{
-    background-color: rgb(93, 59, 148);
-    height: 100%;
-}
-
-#lateral,#cabecalho,#conteudo,#rodape {
-    padding-top: 20px;   
+#mensagem{
+    width: 80%;
+    height: 40px;
+    margin: 5px;
 }

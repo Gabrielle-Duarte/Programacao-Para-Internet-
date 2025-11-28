@@ -2,22 +2,50 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Recrie a pagina</title>
+    <title>Chat</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body class="container">
-    <div id="cima">
-        <div></div>
-        <div></div>
-        <div></div>
-    </div>
-    <div id="corpo">
-        <div id="lateral">NAVEGAÇÃO</div>
-        <div id="centro">
-            <div id="cabecalho">CABEÇALHO</div>
-            <div id="conteudo">CONTEÚDO</div>
-            <div id="rodape">RODAPÉ</div>
+<body>
+    <div id="chat">
+        <div>
+            <p class="nome">Pedro Silva</p>
+            <div class="conversa">
+                <img src="" alt="Foto" class="foto">
+                <p class="mensagem">Olá</p>
+            </div>
+            <p class="horario" style="right: -260px;">00:50</p>
+        </div>
+        <div>
+            <p class="nome">Eu</p>
+            <div class="conversa" style="flex-direction: row-reverse; background-color: palegreen;">
+                <img src="" alt="Foto" class="foto">
+                <p class="mensagem">Não</p>
+            </div>
+            <p class="horario" style="right: -195px;">00:55</p>
+        </div>
+        <div>
+            <p class="nome">Pedro Silva</p>
+            <div class="conversa">
+                <img src="" alt="Foto" class="foto">
+                <p class="mensagem">Vish</p>
+            </div>
+            <p class="horario" style="right: -260px;">01:01</p>
+        </div>
+        <div>
+            <p class="nome">Eu</p>
+            <div class="conversa" style="flex-direction: row-reverse; background-color: palegreen;">
+                <img src="" alt="Foto" class="foto">
+                <p class="mensagem">Puts</p>
+            </div>
+            <p class="horario" style="right: -195px;">00:55</p>
+        </div>
+        <div id="campoEnviar" style="border: solid gray; border-radius: 10px;">
+            <label for="mensagem" hidden>Escrever mensagem</label>
+            <input type="text" name="" id="mensagem" placeholder="Digite sua mensagem">
+            <label for="enviar" hidden>Enviar mensagem</label>
+            <input type="button" value="Enviar" id="enviar">
         </div>
     </div>
 </body>
