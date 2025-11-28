@@ -3,20 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cronômetro</title>
+    <title>Busca de Filmes</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container">
-        <div id="timer">00:00:00</div>
-        <div class="controls">
-            <button id="startPauseBtn">Iniciar</button>
-            <button id="stopBtn">Zerar</button>
+        <div class="search-bar">
+            <h1>Buscador de Filmes</h1>
+            <input type="text" id="iBusca" placeholder="Digite o nome do filmes ou séries...">
+            <button id="btnBusca">Buscar</button>
         </div>
-        <div id="stops">
-            <h3>Paradas</h3>
-            <ul id="stopList"></ul>
-        </div>
+        <div id="movieList"></div>
     </div>
     <script src="script.js"></script>
 </body>
